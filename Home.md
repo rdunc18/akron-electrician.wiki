@@ -12,4 +12,4 @@ Akron Electrician Company has been offering services for over 10 years and is an
  	<li><a href="http://akronelectrician.net/electrical-surge-protection/">Electrical Surge Protection in Akron</a></li>
 </ul>
 
-Being that this is primarily a directory project, we are going to list all notable residential clients and business clients in the greater Akron here.
+Being that this is primarily a directory project, we are going to list all notable residential clients and business clients in the greater Akron here. As well as this blog site: http://www.batterymarket.org/.
